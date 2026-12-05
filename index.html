@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="ka" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Digital Studio — Rustavi, Georgia</title>
+<meta name="description" content="Modern, fast, mobile-first websites for local businesses in Georgia.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Georgian:wght@400;500;700;800&family=Plus+Jakarta+Sans:wght@400;500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script>try{document.documentElement.dataset.theme=localStorage.getItem('theme')||'dark'}catch(e){}</script>
+</head>
+<body>
+<header class="nav">
+  <div class="wrap nav-in">
+    <a href="#top" class="brand" data-brand></a>
+    <nav id="menu" class="links">
+      <a href="#services" data-i18n="nav_services"></a>
+      <a href="#portfolio" data-i18n="nav_portfolio"></a>
+      <a href="#pricing" data-i18n="nav_pricing"></a>
+      <a href="#how" data-i18n="nav_how"></a>
+      <a href="#contact" data-i18n="nav_contact"></a>
+    </nav>
+    <div class="ctrls">
+      <div class="langs" role="group" aria-label="Language">
+        <button class="lang-btn" data-lang="ka">🇬🇪 GE</button>
+        <button class="lang-btn" data-lang="en">🇬🇧 EN</button>
+        <button class="lang-btn" data-lang="ru">🇷🇺 RU</button>
+      </div>
+      <button id="theme" class="icon-btn" aria-label="Theme"><span class="sun">☀️</span><span class="moon">🌙</span></button>
+      <a class="btn btn-wa nav-cta" data-wa data-i18n="cta_order"></a>
+      <button id="burger" class="icon-btn burger" aria-label="Menu" aria-expanded="false"><i></i><i></i><i></i></button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero wrap">
+  <div class="hero-text">
+    <p class="pill" data-i18n="hero_pill"></p>
+    <h1 data-i18n="hero_title"></h1>
+    <p class="lead" data-i18n="hero_sub"></p>
+    <div class="row">
+      <a class="btn btn-wa" data-wa data-i18n="cta_order"></a>
+      <a class="btn btn-ghost" href="#portfolio" data-i18n="hero_view"></a>
+    </div>
+  </div>
+  <div class="hero-art" aria-hidden="true">
+    <div class="phone">
+      <div class="ph-top"></div>
+      <div class="ph-hero"></div>
+      <div class="ph-line"></div><div class="ph-line s"></div>
+      <div class="ph-btn">WhatsApp</div>
+      <div class="ph-map">📍</div>
+    </div>
+    <div class="badge48"><b>48</b><span data-i18n="hours"></span></div>
+  </div>
+</section>
+
+<section id="services" class="sec wrap">
+  <h2 data-i18n="why_title"></h2>
+  <div class="grid4">
+    <article class="card"><div class="ico">⚡</div><h3 data-i18n="f1t"></h3><p data-i18n="f1d"></p></article>
+    <article class="card"><div class="ico">📱</div><h3 data-i18n="f2t"></h3><p data-i18n="f2d"></p></article>
+    <article class="card"><div class="ico">💬</div><h3 data-i18n="f3t"></h3><p data-i18n="f3d"></p></article>
+    <article class="card"><div class="ico">🗺️</div><h3 data-i18n="f4t"></h3><p data-i18n="f4d"></p></article>
+  </div>
+</section>
+
+<section id="portfolio" class="sec wrap">
+  <h2 data-i18n="port_title"></h2>
+  <p class="sub" data-i18n="port_sub"></p>
+  <div class="grid2">
+    <article class="card proj">
+      <div class="frame"><div class="bar"><i></i><i></i><i></i><span>portfoliobarbershop.vercel.app</span></div>
+        <div class="shot s1"><b>Koba's Cut &amp; Shave</b><em>✂️</em></div></div>
+      <h3>Koba's Cut &amp; Shave</h3>
+      <p data-i18n="p1d"></p>
+      <div class="tags" data-tags="p1b"></div>
+      <a class="btn btn-ghost" target="_blank" rel="noopener" href="https://portfoliobarbershop.vercel.app" data-i18n="preview"></a>
+    </article>
+    <article class="card proj">
+      <div class="frame"><div class="bar"><i></i><i></i><i></i><span>kaxipy.github.io/cafe---portfolio-web</span></div>
+        <div class="shot s2"><b>Mziuri Brew &amp; Bake</b><em>☕</em></div></div>
+      <h3>Mziuri Brew &amp; Bake</h3>
+      <p data-i18n="p2d"></p>
+      <div class="tags" data-tags="p2b"></div>
+      <a class="btn btn-ghost" target="_blank" rel="noopener" href="https://kaxipy.github.io/cafe---portfolio-web/" data-i18n="preview"></a>
+    </article>
+  </div>
+</section>
+
+<section id="pricing" class="sec wrap">
+  <h2 data-i18n="price_title"></h2>
+  <div class="tabs" role="tablist">
+    <button class="tab on" data-tab="dev" data-i18n="tabA"></button>
+    <button class="tab" data-tab="care" data-i18n="tabB"></button>
+  </div>
+  <div id="priceGrid" class="grid3"></div>
+  <p class="note" data-i18n="domain_note"></p>
+</section>
+
+<section id="how" class="sec wrap">
+  <h2 data-i18n="how_title"></h2>
+  <ol class="steps">
+    <li class="card"><span class="num">1</span><h3 data-i18n="s1t"></h3><p data-i18n="s1d"></p></li>
+    <li class="card"><span class="num">2</span><h3 data-i18n="s2t"></h3><p data-i18n="s2d"></p></li>
+    <li class="card"><span class="num">3</span><h3 data-i18n="s3t"></h3><p data-i18n="s3d"></p></li>
+  </ol>
+</section>
+
+<section id="quote" class="sec wrap">
+  <div class="card quote">
+    <div><h2 data-i18n="quote_title"></h2><p class="sub" data-i18n="quote_sub"></p></div>
+    <form id="qform" autocomplete="off">
+      <label><span data-i18n="q_type"></span><select id="qType"></select></label>
+      <label><span data-i18n="q_pkg"></span><select id="qPkg"></select></label>
+      <label><span data-i18n="q_name"></span><input id="qName" type="text" required data-ph="q_name_ph"></label>
+      <button class="btn btn-wa" type="submit" data-i18n="q_send"></button>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer id="contact" class="foot">
+  <div class="wrap foot-in">
+    <div><a href="#top" class="brand" data-brand></a><p data-i18n="foot_desc"></p><p class="loc">📍 <span data-i18n="loc"></span></p></div>
+    <div class="fl"><a href="#services" data-i18n="nav_services"></a><a href="#portfolio" data-i18n="nav_portfolio"></a><a href="#pricing" data-i18n="nav_pricing"></a><a href="#how" data-i18n="nav_how"></a></div>
+    <div class="fl">
+      <a data-wa-plain data-phone></a>
+      <a id="igLink" target="_blank" rel="noopener">Instagram</a>
+      <div class="langs"><button class="lang-btn" data-lang="ka">🇬🇪 GE</button><button class="lang-btn" data-lang="en">🇬🇧 EN</button><button class="lang-btn" data-lang="ru">🇷🇺 RU</button></div>
+    </div>
+  </div>
+  <p class="copy wrap">© <span id="yr"></span> <span data-brand></span></p>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
