@@ -2,7 +2,7 @@
 const BRAND = "Digital Studio";
 const WA_NUMBER = "995555450570";           // digits only, for wa.me
 const PHONE_DISPLAY = "+995 555 45 05 70";
-const INSTAGRAM_URL = "PASTE_YOUR_INSTAGRAM_LINK_HERE";
+const INSTAGRAM_URL = "https://www.instagram.com/";
 /* ==================================== */
 
 const T = {
