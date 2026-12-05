@@ -1,5 +1,5 @@
 /* ============ EDIT THESE ============ */
-const BRAND = "[idk name yet] Digital Studio";
+const BRAND = "Digital Studio";
 const WA_NUMBER = "995555000000";           // digits only, for wa.me
 const PHONE_DISPLAY = "+995 555 00 00 00";
 const INSTAGRAM_URL = "PASTE_YOUR_INSTAGRAM_LINK_HERE";
