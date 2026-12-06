@@ -12,7 +12,7 @@
     viber: "",                                  // digits only, e.g. 995555000000. Empty = same number as WhatsApp
     messenger: "FACEBOOK_PAGE_USERNAME_HERE",   // the name after facebook.com/  (not set up yet)
     instagram: "",                              // empty = uses INSTAGRAM_URL from script.js (not set up yet)
-    showUnset: false                            // false = hide options you haven't set up; true = show them greyed out
+    showUnset: true                            // false = hide options you haven't set up; true = show them greyed out
   };
   /* ==================================== */
 
