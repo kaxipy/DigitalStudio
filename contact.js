@@ -22,7 +22,7 @@
   const WA = () => (typeof WA_NUMBER !== "undefined" ? WA_NUMBER : "");
   const curLang = () => (typeof lang !== "undefined" ? lang : "ka");
   const igUrl = () => CFG.instagram || (typeof INSTAGRAM_URL !== "undefined" ? INSTAGRAM_URL : "");
-  const igUser = () => isSet(igUrl()) ? igUrl().split("?")[0].split("/").filter(Boolean).pop() : "";
+  const igUser = () => { const u = igUrl(); if (!isSet(u)) return ""; try { return new URL(u).pathname.split("/").filter(Boolean)[0] || ""; } catch (e) { return ""; } }; // empty if the link has no profile name
 
   const TX = {
     ka: { title: "როგორ გირჩევნიათ დაკავშირება?", sub: "შეტყობინება წინასწარ მზადდება.", copy: "შეტყობინების კოპირება", copied: "შეტყობინება დაკოპირდა — ჩასვით ჩატში.", fail: "ავტომატურად ვერ დაკოპირდა — გამოიყენეთ ღილაკი „შეტყობინების კოპირება“.", appfail: "აპლიკაცია არ გაიხსნა? შესაძლოა დაყენებული არ გაქვთ — სცადეთ სხვა გზა. შეტყობინება დაკოპირებულია.", notset: "ჯერ არ არის დაყენებული", call: "დარეკვა", close: "დახურვა" },
