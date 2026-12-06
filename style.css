@@ -32,7 +32,8 @@ h3{font-size:1.15rem;margin-bottom:8px}
 .burger[aria-expanded=true] i:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:12px 22px;border-radius:12px;font-weight:700;font-size:.95rem;border:1px solid transparent;cursor:pointer;transition:transform .2s,box-shadow .2s,background .2s}
 .btn:hover{transform:translateY(-2px)}
-.btn-wa{background:linear-gradient(135deg,var(--green),#0EA5A4);color:#fff;box-shadow:0 10px 24px -10px var(--green)}
+.btn-wa{background:linear-gradient(110deg,#1FAF5B,#0A7CFF 35%,#7360F2 65%,#DD2A7B);background-size:140% 100%;background-position:0 0;color:#fff;box-shadow:0 10px 24px -10px #7360F2;transition:background-position .5s,transform .2s,box-shadow .2s}
+.btn-wa:hover{background-position:100% 0}
 .btn-ghost{border-color:var(--line);background:var(--card-solid)}
 .btn-ghost:hover{border-color:var(--blue)}
 .hero{display:grid;grid-template-columns:1.2fr .8fr;gap:48px;align-items:center;padding-top:72px}
