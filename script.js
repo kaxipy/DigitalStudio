@@ -106,7 +106,6 @@ function applyLang(l) {
 
 /* init static bits */
 $$("[data-brand]").forEach(el => el.textContent = BRAND);
-document.title = `${BRAND} — Rustavi, Georgia`;
 $$("[data-phone]").forEach(a => { a.textContent = "📞 " + PHONE_DISPLAY; a.href = waLink(T[lang].msg_gen); a.target = "_blank"; });
 $("#igLink").href = INSTAGRAM_URL;
 $("#yr").textContent = new Date().getFullYear();
